@@ -24,7 +24,7 @@ Las instrucciones a continuación cubren tanto Scala 2 como Scala 3.
 <div class="inline-sticky-top">
 {% altDetails need-help-info-box '¿Necesitas ayuda?' class=help-info %}
 *Si tienes problemas para configurar Scala, no dudes en pedir ayuda en el canal `#scala-users` de
-[nuestro Discord](https://discord.com/invite/scala).*
+[nuestro Discord](https://discord.com/invite/scala). Solo en inglés.*
 {% endaltDetails %}
 </div>
 
