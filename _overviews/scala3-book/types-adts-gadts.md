@@ -58,6 +58,10 @@ enum Planet(mass: Double, radius: Double):
   // 5 or 6 more planets ...
 ```
 
+Note that `mass` and `radius` are not declared with `val`.
+Like class parameters without `val` or `var`, they are private to the enum: they can be used in its definitions, such as `surfaceGravity`, but `Planet.Earth.mass` does not compile.
+To make a parameter accessible from outside, declare it with `val`, as `rgb` is in the `Color` example above.
+
 Like classes and `case` classes, you can also define a companion object for an enum:
 
 ```scala
