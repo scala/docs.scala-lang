@@ -133,7 +133,7 @@ testimonials:
 ## Программирование реактивных систем
 
 [Программирование реактивных систем][Programming Reactive Systems]
-(также доступно на [edX](https://www.edx.org/course/scala-akka-reactive))
+(также доступно на [edX](https://www.edx.org/learn/scala/ecole-polytechnique-federale-de-lausanne-programming-reactive-systems))
 обучает писать адаптивные, масштабируемые и отказоустойчивые системы с помощью библиотеки Akka.
 
 ## Курсы по Скала 2

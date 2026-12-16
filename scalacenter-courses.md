@@ -134,7 +134,7 @@ and Spark.
 
 ## Programming Reactive Systems
 
-[Programming Reactive Systems] (also available on [edX](https://www.edx.org/course/scala-akka-reactive))
+[Programming Reactive Systems] (also available on [edX](https://www.edx.org/learn/scala/ecole-polytechnique-federale-de-lausanne-programming-reactive-systems))
 teaches how to write responsive, scalable, and resilient systems with the
 library Akka.
 
