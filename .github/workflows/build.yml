@@ -23,7 +23,7 @@ jobs:
       - name: HTMLProofer
         run: |
           # # Checking for docs.scala-lang/blob/main leads to a chicken and egg problem because of the edit links of new pages.
-          bundle exec htmlproofer ./_site/\
+          bundle exec ruby scripts/htmlproofer.rb ./_site/\
              --only-4xx\
              --ignore-status-codes "400,401,403,429"\
              --ignore-empty-alt\
